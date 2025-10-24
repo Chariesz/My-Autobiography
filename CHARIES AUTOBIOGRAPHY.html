@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Autobiography — Charies P. Carpina</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #f6f6f7;
+      --card: #ffffff;
+      --accent: #0b0b0b;
+      --muted: #6b7280;
+      --glass: rgba(11,11,11,0.06);
+      --radius: 14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    *{box-sizing: border-box}
+    html,body{height:100%;margin:0}
+    body{
+      background: linear-gradient(180deg, #fbfbfc 0%, var(--bg) 100%);
+      color: #111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:880px;
+      margin:auto;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 8px 30px rgba(16,24,40,0.08);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:0;
+    }
+
+    /* Left column */
+    .profile{
+      padding:28px;
+      background:linear-gradient(180deg, rgba(0,0,0,0.02), rgba(0,0,0,0.01));
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:flex-start;
+      justify-content:flex-start;
+    }
+
+    /* Small square image */
+    .avatar{
+      width:160px;
+      height:160px;
+      border-radius:14px;
+      overflow:hidden;
+      background:linear-gradient(135deg,var(--accent), #333);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:28px;
+      margin:auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:14px;
+    }
+
+    .name{font-size:20px;font-weight:700;margin:0;text-align:center;width:100%}
+    .sub{color:var(--muted);font-size:13px;margin-top:6px;text-align:center;width:100%}
+
+    .info-list{width:100%;display:flex;flex-direction:column;gap:10px;margin-top:6px}
+    .info-item{font-size:14px;color:#111827}
+    .info-key{color:var(--muted);font-size:12px}
+
+    .fav-color{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      margin-top:6px;
+    }
+    .color-swatch{width:28px;height:28px;border-radius:6px;background:var(--accent);box-shadow:0 2px 8px rgba(11,11,11,0.15)}
+
+    /* Right column */
+    .content{
+      padding:28px 32px;
+    }
+
+    header h1{margin:0;font-size:22px}
+    header p{margin:6px 0 18px;color:var(--muted)}
+
+    section{margin-bottom:18px}
+    h2{font-size:16px;margin:0 0 10px}
+    p{margin:0;color:#111827;line-height:1.5}
+
+    .pill{
+      display:inline-block;padding:6px 10px;border-radius:999px;font-size:13px;background:var(--glass);border:1px solid rgba(0,0,0,0.04)
+    }
+
+    .hobby-list{display:flex;flex-wrap:wrap;gap:10px}
+    .hobby{padding:8px 12px;border-radius:10px;background:#fff;border:1px solid rgba(16,24,40,0.04);box-shadow:0 2px 8px rgba(16,24,40,0.03);font-size:13px}
+
+    .goals{background:linear-gradient(90deg, rgba(11,11,11,0.03), rgba(11,11,11,0.01));padding:12px;border-radius:10px;border:1px solid rgba(11,11,11,0.04)}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:760px){
+      .card{grid-template-columns:1fr;}
+      .avatar{height:140px;width:140px}
+    }
+ </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="article" aria-labelledby="title">
+      <aside class="profile">
+        <div class="avatar" aria-hidden="true">
+          <img src="https://scontent.fceb2-1.fna.fbcdn.net/v/t1.15752-9/462563611_939532478079232_4543356424208883946_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=103&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeFrD1c948aY1UB5vbr4BCGuNmumzcvi7b42a6bNy-LtvqOZzERVpq6XSendurfhJ8ECJElLZpHMJm_QhYi-X6tw&_nc_ohc=Fop5ewVun6UQ7kNvwEz-BBw&_nc_oc=AdkHSHuLXp9EURPQZo3N7dEb9_2_gwGc0hgVc0aFZOmIEQvTe2LOY_TXskNE72GDhlVwTotULDeKq72XLncJ6zx2&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fceb2-1.fna&oh=03_Q7cD3gERqAaR6ghAr5ZXorBh7G40Rdca2q_hjZWWY0jRownM6Q&oe=69225FFB" alt="Profile Photo">
+        </div>
+
+        <div>
+          <h3 class="name">Charies P. Carpina</h3>
+          <div class="sub">Born August 11, 2007 — Overland, Buenavista, Bohol</div>
+        </div>
+
+        <div class="info-list" role="list">
+          <div class="info-item" role="listitem"><span class="info-key">Age:</span> 18</div>
+          <div class="info-item" role="listitem"><span class="info-key">Location:</span> Agus Gamay, Lapu-Lapu City</div>
+          <div class="info-item" role="listitem"><span class="info-key">Family:</span> One of seven children (5th child)</div>
+          <div class="info-item" role="listitem"><span class="info-key">Personality:</span> Ambivert, open to learning</div>
+        </div>
+
+        <div style="margin-top:6px">
+          <div class="info-key">Favorite color</div>
+          <div class="fav-color">
+            <div class="color-swatch" aria-hidden="true"></div>
+            <div>
+              <div style="font-weight:600">Black</div>
+              <div style="font-size:13px;color:var(--muted)">Represents power, elegance, mystery, confidence, and sophistication.</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header>
+          <h1 id="title">All about me</h1>
+          <p>Hi — I’m Charies. Below is a short introduction about who I am, what I enjoy, and what I hope to achieve.</p>
+        </header>
+
+        <section aria-labelledby="hobbies">
+          <h2 id="hobbies">My hobbies</h2>
+          <p>I love listening to music because it’s an enjoyable way to relax and it lifts my mood. During my free time I enjoy watching anime and K-dramas. I also love sleeping and eating — simple pleasures that make life cozy and fun.</p>
+
+          <div style="margin-top:10px" class="hobby-list" aria-hidden="true">
+            <span class="hobby">Listening to music</span>
+            <span class="hobby">Watching anime</span>
+            <span class="hobby">Watching K-dramas</span>
+            <span class="hobby">Sleeping</span>
+            <span class="hobby">Eating</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="goals">
+          <h2 id="goals">Goals & aspirations</h2>
+          <div class="goals">
+            <p>My goal is to graduate from college and work in a good company so I can become financially stable and help my family. Given the budget and opportunities, I want to travel to beautiful places in the Philippines and visit other countries — especially Japan, which is my dream destination.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="family">
+          <h2 id="family">Family</h2>
+          <p>I come from a family of seven and I am the fifth child. Family is very important to me and one of my motivations for working hard and achieving my goals.</p>
+        </section>
+
+        <footer>
+          <div class="pill">Ambivert • Open to learning • Timeless style</div>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>
